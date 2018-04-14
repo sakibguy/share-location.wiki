@@ -20,5 +20,5 @@
 | -- |  |  |  |  |  |  |
 | -- |  |  |  |  |  |  |
 | -- |  |  |  |  |  |  |
-| 02 | 14 Apr, 2018 <br> **2h 40m**| [1.6.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr14.1.6.0) | 1. Updated lff (look and feel, feet) <br>2. Added banner ads | [see](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr14.1.6.0) |  |  |
+| 02 | 14 Apr, 2018 <br> **4h 2m**| [1.6.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr14.1.6.0) | 1. Updated lff (look and feel, feet) <br>2. Added banner ads <br>3. Business: Marketing - 1h 22m | [see](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr14.1.6.0) |  |  |
 | 01 | 13 Apr, 2018 <br> **3h 42m**| [1.5.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr14.1.5.0) | 1. Created wiki <br>2. [Motivation](https://codelabs.developers.google.com/codelabs/realtime-asset-tracking/index.html?index=..%2F..%2Findex#5) | [see](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr14.1.5.0) |  |  |
