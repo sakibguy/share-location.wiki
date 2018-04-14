@@ -1,29 +1,23 @@
 **Outcome:** Shortly but effectively, see others [time](https://docs.google.com/spreadsheets/d/1IP9ByxaY6Sc1LMBdO3mEziDH56hT4Oy0PyKxiQGM1jY/edit#gid=0)
 
-| Datetime | versions | challenges | features | fixes | performance |
-| ------------- |:-------------:| -----:| :-------------:| :-----:| -----:|
-| 13 Apr, 2018 <br> **3h 42m**| [1.5.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr14.1.5.0) | 1. Created wiki <br>2. [Motivation](https://codelabs.developers.google.com/codelabs/realtime-asset-tracking/index.html?index=..%2F..%2Findex#5) | [see](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr14.1.5.0) |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+| SN | Datetime | versions | challenges | features | fixes | performance |
+| -- |:-------------:|:-------------:| -----:| :-------------:| :-----:| -----:|
+| -- | 13 Apr, 2018 <br> **3h 42m**| [1.5.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr14.1.5.0) | 1. Created wiki <br>2. [Motivation](https://codelabs.developers.google.com/codelabs/realtime-asset-tracking/index.html?index=..%2F..%2Findex#5) | [see](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr14.1.5.0) |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
+| -- |  |  |  |  |  |  |
