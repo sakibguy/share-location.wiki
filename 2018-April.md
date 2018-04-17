@@ -16,7 +16,7 @@
 | -- |  |  |  |  |  |  |
 | -- |  |  |  |  |  |  |
 | -- |  |  |  |  |  |  |
-| 06 | 15 Apr, 2018 <br> **3h 12m** | [1.8.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr18.1.8.0) | 1. **ADDED** streetview to make better UX <br>2. **AUTO SHOWING** users info at the marker <br>3. **ANALYZED** streetview goog app vs streetview coding |  |  |  |
+| 06 | 15 Apr, 2018 <br> **3h 12m** | [1.8.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr18.1.8.0) | 1. **ADDED** streetview for better UX <br>2. **AUTO SHOWING** users info at the marker <br>3. **ANALYZED** streetview goog app vs streetview coding |  |  |  |
 | -- |  |  |  |  |  |  |
 | -- |  |  |  |  |  |  |
 | 03 | 15 Apr, 2018 <br> **10h**| [1.7.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr15.1.7.0) | 1. ADDED functional logout icon<br>2. UPDATED signup & login<br>3. **Ready to change** code<br>4. Showing name at infowindow<br>5. **Debugger** importance |  |  |  |
