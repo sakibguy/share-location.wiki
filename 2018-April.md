@@ -13,9 +13,9 @@
 | -- |  |  |  |  |  |  |
 | -- |  |  |  |  |  |  |
 | -- |  |  |  |  |  |  |
-| -- |  |  |  |  |  |  |
-| -- |  |  |  |  |  |  |
-| -- |  |  |  |  |  |  |
+| 09 | 21 Apr, 2018 <br> **** | [1.10.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr21.1.10.0) | 📗 SOLVED issue, different marker's same image.<br>📗 ADDED feature, black box (camera focus point).<br>📗 ADDED feature, picture icon for the location with user-friendly functionality.<br>📗 UPDATED screenshots |  |  |  |
+| 08 |  |  |  |  |  |  |
+| 07 |  |  |  |  |  |  |
 | 06 | 18 Apr, 2018 <br> **7h 7m** | [1.9.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr18.1.9.0) <br>[1.8.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr18.1.8.0) | 1. **ANALYZED** design + code <br>2. **ADDED** features: danger icons sound and client functionality <br>3. **UPDATED** screenshots <br><br>1. **ADDED** streetview for better UX <br>2. **AUTO SHOWING** users info at the marker <br>3. **ANALYZED** streetview goog app vs streetview coding |  |  |  |
 | 05 |  |  |  |  |  |  |
 | 04 |  |  |  |  |  |  |
