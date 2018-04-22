@@ -12,7 +12,8 @@
 | -- |  |  |  |  |  |  |
 | -- |  |  |  |  |  |  |
 | -- |  |  |  |  |  |  |
-| -- |  |  |  |  |  |  |
+| 10 | 22 Apr, 2018 <br> **** | [1.10.1](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr22.1.10.1) | 📗 **SOLVED** 2 issues and 1 **OPEN ISSUE**
+📗 **UPDATED** Live friends feature |  |  |  |
 | 09 | 21 Apr, 2018 <br> **3h 23m** | [1.10.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr21.1.10.0) | 📗 **SOLVED** issue, different marker's same image.<br>📗 **ADDED** feature, black box (camera focus point).<br>📗 **ADDED** feature, picture icon for the location with user-friendly functionality.<br>📗 **UPDATED** screenshots |  |  |  |
 | 08 |  |  |  |  |  |  |
 | 07 |  |  |  |  |  |  |
