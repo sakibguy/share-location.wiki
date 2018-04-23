@@ -12,9 +12,8 @@
 | -- |  |  |  |  |  |  |
 | -- |  |  |  |  |  |  |
 | 11 | 23 Apr, 2018 <br> **** | [1.11.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr23.1.11.0) | 📗 **CHANGED** marker color: green=live users, red = danger <br>📗 **PLAYED** siren sound to others when anyone pressed on the danger button.<br> 📗 **MADE** animated marker at danger<br> 📗 **SEEN** by every live users who is at danger now |  |  |  |
-| 10 | 22 Apr, 2018 <br> **9h** | [1.10.1](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr22.1.10.1) | 📗 **SOLVED** 2 issues and 1 **OPEN ISSUE**
-📗 **UPDATED** Live friends feature |  |  |  |
-| 09 | 21 Apr, 2018 <br> **3h 23m** | [1.10.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr21.1.10.0) | 📗 **SOLVED** issue, different marker's same image.<br>📗 **ADDED** feature, black box (camera focus point).<br>📗 **ADDED** feature, picture icon for the location with user-friendly functionality.<br>📗 **UPDATED** screenshots |  |  |  |
+| 10 | 22 Apr, 2018 <br> **9h** | [1.10.1](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr22.1.10.1) | 📗 **SOLVED** 2 issues and 1 **OPEN ISSUE** 📗 **UPDATED** Live friends feature |  |  |  |
+| 09 | 21 Apr, 2018 <br> **3h 23m** | [1.10.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr21.1.10.0) | 📗 **SOLVED** issue, different marker's same image.<br>📗 **ADDED** feature, black box (camera focus point).<br>📗 **ADDED** feature, picture icon for the location with user-friendly functionality <br>📗 **UPDATED** screenshots |  |  |  |
 | 08 |  |  |  |  |  |  |
 | 07 |  |  |  |  |  |  |
 | 06 | 18 Apr, 2018 <br> **7h 7m** | [1.9.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr18.1.9.0) <br>[1.8.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr18.1.8.0) | 1. **ANALYZED** design + code <br>2. **ADDED** features: danger icons sound and client functionality <br>3. **UPDATED** screenshots <br><br>1. **ADDED** streetview for better UX <br>2. **AUTO SHOWING** users info at the marker <br>3. **ANALYZED** streetview goog app vs streetview coding |  |  |  |
