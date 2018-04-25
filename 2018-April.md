@@ -9,7 +9,7 @@
 | -- |  |  |  |  |  |  |
 | -- |  |  |  |  |  |  |
 | -- |  |  |  |  |  |  |
-| -- |  |  |  |  |  |  |
+| 13 | 25 Apr, 2018 <br> ****(dev) | [1.12.0]() | DEV <br>📗 **REDESIGNED** data model or structure <br>📗 **SET** debugger as mendatory<br> 📗 **ANALYZED** features for user engagement<br> 📗 **UNDERSTOOD** soon will face rendering problem due to concurrent big userbase |  |  |  |
 | 12 | 24 Apr, 2018 <br> **3h 50m**(m) | [1.11.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr23.1.11.0) | MARKETING <br>📗 **CREATED** upgradable Marketing [structure](https://drive.google.com/drive/folders/1Xcj3QPpJBLo-9k9lkRdzqO5eQBR2Cngq) <br>📗 **CREATED** [RERO-report-template-v1.1.0](https://drive.google.com/drive/folders/1Xcj3QPpJBLo-9k9lkRdzqO5eQBR2Cngq) for myself marketing <br>📗 **CREATED**  [questions](https://docs.google.com/document/d/1Pu5sgIx8utfpogPx2Nh3yBA1e2ps4b8XJXGSN4yEPGc/edit) for testers |  |  |  |
 | 11 | 23 Apr, 2018 <br> **6h 5m** | [1.11.0](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr23.1.11.0) | DEV <br>📗 **CHANGED** marker color: green=live users, red = danger <br>📗 **PLAYED** siren sound to others when anyone pressed on the danger button.<br> 📗 **MADE** animated marker at danger<br> 📗 **SEEN** by every live users who is at danger now |  |  |  |
 | 10 | 22 Apr, 2018 <br> **9h**(d) | [1.10.1](https://github.com/sakib-rahman-bangladesh/share-location/releases/tag/cr2018.Apr22.1.10.1) | 📗 **SOLVED** 2 issues and 1 **OPEN ISSUE** 📗 **UPDATED** Live friends feature |  |  |  |
