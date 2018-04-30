@@ -1,3 +1,4 @@
+**TODO:** Count days & total time & avg hour spend daily
 **Outcome:** Shortly but effectively, see others [time](https://docs.google.com/spreadsheets/d/1IP9ByxaY6Sc1LMBdO3mEziDH56hT4Oy0PyKxiQGM1jY/edit#gid=0)
 
 | SN | Time | version | feature challenges | fixes |
